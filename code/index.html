@@ -2,11 +2,333 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="/src/style.css" rel="stylesheet">
-    <title>Title</title>
+    <title>Tarea - 4</title>
   </head>
-  <body>
+  <body class="bg-black text-white font-[Space_Grotesk] max-w-screen">
+
+    <header class="w-[60%] relative pt-10 mx-auto bg-black md:flex md:w-[100%] md:pt-5 md:mb-10 lg:w-[85%] lg:relative lg:mb-10">
+      <img class="mx-auto z-30 mb-5 md:ml-5 md:pl-5 lg:m-0 lg:px-0" src="./assets/logo.svg" alt="Logo adamkeyes">
+      
+      <nav class="md:z-10 lg:ml-auto lg:pt-8">
+        <ul class="flex justify-around mb-10 md:gap-5 md:pr-5">
+          <li class="md:pt-4"><a class="inline-block hover:scale-125 transition-transform" href="#"><img src="./assets/git-hub.svg" alt="github icon"></a></li>
+          <li class="md:pt-4"><a class="inline-block hover:scale-105 transition-transform" href="#"><img src="./assets/shape.svg" alt="icon"></a></li>
+          <li class="md:pt-4"><a class="inline-block hover:scale-105 transition-transform" href="#"><img src="./assets/link.svg" alt="linkedin icon"></a></li>
+          <li class="md:pt-4"><a class="inline-block hover:scale-105 transition-transform" href="#"><img src="./assets/twitter.svg" alt="twitter icon"></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="lg:w-[85%] lg:mx-auto">
+      <section class="w-[85%] mx-auto md:flex md:mb-35 lg:w-[100%]">
+        <div class="mb-20 md:col-start-2 md:w-[0%]">
+          <img class="relative mx-auto bg-gradient-to-b from-black-5% to-[#1D1D1D] w-60 h-100 z-10 md:w-[50%] md:hidden" src="./assets/man.png" alt="Face foto">
+          <img class="hidden lg:hidden md:block md:absolute md:top-0 md:right-0 md:w-100 md:h-160" src="./assets/img-midle.png" alt="">
+          <img class="hidden lg:block lg:absolute lg:top-0 lg:right-20 lg:z-0 lg:w-90 lg:h-140 2xl:w-110 2xl:h-150" src="./assets/img-grande.png" alt="">
+          <img class="absolute top-50 -left-15 z-0 md:absolute md:-left-1 md:top-20 md:w-70 lg:hidden" src="./assets/elipsis.svg" alt="">
+          <img class="absolute top-100 left-86 md:z-20 md:absolute md:left-170 md:top-107 lg:hidden" src="./assets/circle.svg" alt="">  
+          <img class="hidden lg:block lg:absolute lg:-left-20 lg:top-40" src="./assets/elipsis-lg.svg" alt="">   
+          <img class="hidden lg:block lg:absolute lg:left-127 lg:top-75 lg:size-[15%] xl:left-185 xl:top-95 2xl:left-285" src="./assets/oval.svg" alt="">           
+        </div>
+
+
+        <div class="w-[80%] mx-auto md:col-start-1 md:w-[60%] md:justify-start md:z-40 md:ml-0 ">
+          <h1 class="font-bold text-4xl text-center mb-5 md:text-start md:z-50 md:text-6xl md:mb-20 lg:mb-10">Nice to meet you! I'm <span class="underline decoration-[#4EE0A0] underline-offset-8 font-bold">Adam Keyes</span></h1>
+          <p class="text-center leading-8 text-[#D9D9D9] mb-5 md:text-start md:text-lg md:mb-20 lg:mb-10 lg:w-[75%]">Based in the UK, I'm a front-end developer passionate about building accessible web apps that users love.</p>
+          <span class="flex justify-center md:justify-start">
+            <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-8 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">CONTACT ME</a>
+          </span>          
+        </div>
+
+      </section>
+
+      <section class="w-[85%] mb-20 mx-auto flex flex-col border-t-1 border-b-1 py-5 relative md:grid md:grid-cols-2 
+      md:grid-rows-3 md:border-b-0 md:pt-15 md:mb-30 lg:w-[100%] lg:border-t-2 lg:mx-0
+      lg:grid-cols-3">
+        <div class="text-center mb-5 md:text-start">
+          <h3 class="font-bold text-2xl md:text-4xl">
+            HTML
+          </h3>
+          <span class="text-[#D9D9D9] md:text-lg">
+            4 Years Experience
+          </span>
+        </div>
+        <div class="text-center mb-5 md:text-start">
+          <h3 class="font-bold text-2xl md:text-4xl">
+            CSS
+          </h3>
+          <span class="text-[#D9D9D9] md:text-lg">
+            4 Years Experience
+          </span>
+        </div>
+        <div class="text-center mb-5 md:text-start">
+          <h3 class="font-bold text-2xl md:text-4xl">
+            Javascript
+          </h3>
+          <span class="text-[#D9D9D9] md:text-lg">
+            4 Years Experience  
+          </span>
+        </div>
+        <div class="text-center mb-5 md:text-start">
+          <h3 class="font-bold text-2xl md:text-4xl">
+            Accessibility
+          </h3>
+          <span class="text-[#D9D9D9] md:text-lg">
+            4 Years Experience
+          </span>
+        </div>
+        <div class="text-center mb-5 md:text-start">
+          <h3 class="font-bold text-2xl md:text-4xl">
+            React
+          </h3>
+          <span class="text-[#D9D9D9] md:text-lg">
+            3 Years Experience
+          </span>
+        </div>
+        <div class="text-center mb-5 md:text-start">
+          <h3 class="font-bold text-2xl md:text-4xl">
+            Sass
+          </h3>
+          <span class="text-[#D9D9D9] md:text-lg">
+            3 Years Experience
+          </span>
+        </div>
+        <img class="absolute -bottom-16 -right-9 md:-bottom-11 md:-right-15 lg:-right-20 lg:-bottom-3" src="./assets/elipsis-right.svg" alt="">
+      </section>
+
+      <section class="w-[85%] mx-auto mb-20 lg:w-[100%]">
+        <div class="flex">
+          <h2 class="font-bold text-4xl">
+            Projects
+          </h2>
+          <span class="flex justify-center ml-auto">
+            <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">CONTACT ME</a>
+          </span>        
+        </div>
+        <section class="md:grid md:grid-cols-2 md:gap-5">
+          <section>
+            <img class="mb-5 w-[100%]" src="./assets/picture_1.png" alt="">
+
+            <h3 class="mb-3 font-bold text-2xl">
+              DESING PORTFOLIO
+            </h3>
+            <div class="flex gap-10 mb-5 text-[#D9D9D9]">
+              <span>
+                HTML
+              </span>
+              <span>
+                CSS
+              </span>
+            </div>
+          </div>
+
+          <div class="flex gap-5">
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW PROJECT</a>
+            </span>     
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW CODE</a>
+            </span>     
+          </section>
+          
+          <section>
+            <img class="mb-5 w-[100%]" src="./assets/picture_2.png" alt="">
+
+            <h3 class="mb-3 font-bold text-2xl">
+              E-LEARNING LANDING PAGE
+            </h3>
+            <div class="flex gap-10 mb-5 text-[#D9D9D9]">
+              <span>
+                HTML
+              </span>
+              <span>
+                CSS
+              </span>
+            </div>
+          </div>
+
+          <div class="flex gap-5">
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW PROJECT</a>
+            </span>     
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW CODE</a>
+            </span>     
+          </section>
+
+          <section>
+            <img class="mb-5 w-[100%]" src="./assets/picture_3.png" alt="">
+
+            <h3 class="mb-3 font-bold text-2xl">
+              TODO WEB APP
+            </h3>
+            <div class="flex gap-10 mb-5 text-[#D9D9D9]">
+              <span>
+                HTML
+              </span>
+              <span>
+                CSS
+              </span>
+              <span>
+                JAVASCRIPT
+              </span>
+            </div>
+          </div>
+
+          <div class="flex gap-5">
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW PROJECT</a>
+            </span>     
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW CODE</a>
+            </span>     
+          </section>
+
+          <section>
+            <img class="mb-5 w-[100%]" src="./assets/picture_4.png" alt="">
+
+            <h3 class="mb-3 font-bold text-2xl">
+              ENTERTAINMENT WEB APP
+            </h3>
+            <div class="flex gap-10 mb-5 text-[#D9D9D9]">
+              <span>
+                HTML
+              </span>
+              <span>
+                CSS
+              </span>
+              <span>
+                JAVASCRIPT
+              </span>
+            </div>
+          </div>
+
+          <div class="flex gap-5">
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW PROJECT</a>
+            </span>     
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW CODE</a>
+            </span>     
+          </section>
+
+          <section>
+            <img class="mb-5 w-[100%]" src="./assets/picture_5.png" alt="">
+
+            <h3 class="mb-3 font-bold text-2xl">
+              MEMORY GAME
+            </h3>
+            <div class="flex gap-10 mb-5 text-[#D9D9D9]">
+              <span>
+                HTML
+              </span>
+              <span>
+                CSS
+              </span>
+              <span>
+                JAVASCRIPT
+              </span>
+            </div>
+          </div>
+
+          <div class="flex gap-5">
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW PROJECT</a>
+            </span>     
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW CODE</a>
+            </span>     
+          </section>
+
+          <section>
+            <img class="mb-5 w-[100%]" src="./assets/picture_6.png" alt="">
+
+            <h3 class="mb-3 font-bold text-2xl">
+              ART GALLERY SHOWCASE
+            </h3>
+            <div class="flex gap-10 mb-5 text-[#D9D9D9]">
+              <span>
+                HTML
+              </span>
+              <span>
+                CSS
+              </span>
+              <span>
+                JAVASCRIPT
+              </span>
+            </div>
+          </div>
+
+          <div class="flex gap-5">
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW PROJECT</a>
+            </span>     
+            <span class="flex justify-center">
+              <a class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" href="#">VIEW CODE</a>
+            </span>     
+          </section>
+      </section>
+
+      </section>
+    </main>
+
+    <footer class="bg-[#242424] py-10 md:pb-0 lg:w-[100%]">
+      <section class="w-[90%] mx-auto md:w-[50%] md:mb-25 lg:flex lg:w-[80%] lg:gap-40">
+        <div class="lg:flex lg:flex-col lg:w-[100%]">
+          <h2 class="text-center text-3xl font-bold md:text-5xl md:mb-10 lg:text-start" > 
+            Contact
+          </h2>
+
+          <p class="text-[#D9D9D9] leading-7 text-center md:text-lg md:mb-10 lg:text-start">
+            I would love to hear about your project and how I could help. Please fill in the form, and I'll get back to you as soon as possible.
+          </p>          
+        </div>
+
+        
+        <form class="text-[#D9D9D9] border-b-1 mb-10 relative md:border-b-0 lg:w-[100%]" action="/my-handling-form-page" method="post">
+          <ul class="flex flex-col">
+            <li class="flex flex-col">
+              <label  for="name">NAME</label>
+              <input class="border-b-1 mb-5" type="text" id="name" name="user_name" />
+            </li>
+            <li class="flex flex-col">
+              <label for="mail">EMAIL</label>
+              <input class="border-b-1 mb-5" type="email" id="mail" name="user_mail" />
+            </li>
+            <li class="flex flex-col">
+              <label for="msg">MESSAGE</label>
+              <textarea class="border-b-1 mb-2" id="msg" name="user_message"></textarea>
+            </li>
+            <li class="ml-auto">
+              <button class="inline-block mb-10 underline decoration-[#4EE0A0] underline-offset-15 decoration-2 font-bold text-center hover:text-[#4EE0A0]" type="submit">SEND MESSAGE</button>
+            </li>
+          </ul>
+          <img class="absolute top-36.5 -left-6 md:top-55 md:-left-48 lg:hidden" src="./assets/elipsis.svg" alt="">
+          <img class="hidden lg:block lg:absolute lg:right-150 xl:right-181 2xl:right-300" src="./assets/elipsis-lg.svg" alt="">
+        </form>
+      </section>
+
+      <div class="flex flex-col md:border-t-1 pt-10 md:flex md:flex-row lg:w-[80%] lg:mx-auto">
+        <img class="mx-auto mb-10 md:ml-10" src="./assets/logo.svg" alt="Logo adamkeyes">
+      
+        <nav class="mx-auto md:ml-auto md:mr-10">
+          <ul class="flex gap-10 mb-10">
+            <li><a class="inline-block hover:scale-125 transition-transform" href="#"><img src="./assets/git-hub.svg" alt="github icon"></a></li>
+            <li><a class="inline-block hover:scale-105 transition-transform" href="#"><img src="./assets/shape.svg" alt="icon"></a></li>
+            <li><a class="inline-block hover:scale-105 transition-transform" href="#"><img src="./assets/link.svg" alt="linkedin icon"></a></li>
+            <li><a class="inline-block hover:scale-105 transition-transform" href="#"><img src="./assets/twitter.svg" alt="twitter icon"></a></li>
+          </ul>
+        </nav>
+      </div>
+
+
+    </footer>
+
   </body>
 </html>
